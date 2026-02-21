@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debi Maya Bhujel Grocery Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            background: white;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2e7d32;
+        }
+        .price {
+            color: red;
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #2e7d32;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        footer {
+            background: #ddd;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Debi Maya Bhujel Grocery & Snacks</h1>
+    <p>Garganda Tea Garden, Bhujel Line</p>
+</header>
+
+<section>
+    <h2>🛒 Grocery Items</h2>
+    <p>All daily grocery items available here.</p>
+</section>
+
+<section>
+    <h2>🍽 Snacks Corner</h2>
+    <p>Veg Momo (12 pcs) - <span class="price">₹30</span></p>
+    <p>Chicken Momo (12 pcs) - <span class="price">₹50</span></p>
+    <p>Samosa - <span class="price">₹10 per piece</span></p>
+    <p>Pakora - <span class="price">₹5 per piece</span></p>
+    <p>Cake - <span class="price">₹250 to ₹600</span></p>
+</section>
+
+<section>
+    <h2>📞 Contact Details</h2>
+    <p>Phone: 9733297781</p>
+    <p>WhatsApp Orders: 9775438686</p>
+    <p>Open: 6:00 AM – 10:00 PM</p>
+    <a class="btn" href="https://wa.me/919775438686">Order on WhatsApp</a>
+</section>
+
+<footer>
+    Garganda Tea Garden, Alipurduar District
+</footer>
+
+</body>
+</html>
